@@ -1,2 +1,3 @@
 # Rock-paper-scissors-project-js
-Small project built using JavaScript, HTML, and CSS. This project is a Rock Paper Scissors game.
+This is a small project created using JavaScript, HTML and CSS.
+This project shows a simple Rock Paper Scissors game.
